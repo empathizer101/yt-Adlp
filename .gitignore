@@ -1,0 +1,45 @@
+# ============================================================================
+# Reference & Legacy Windows Desktop Binaries (keep locally, never commit)
+# ============================================================================
+Copied-from-yt-dlp-gui/
+yt-dlp.exe
+ffmpeg/
+*.exe
+*.7z
+
+# ============================================================================
+# Versioned Build & Distribution Outputs (publish APKs via GitHub Releases)
+# ============================================================================
+build_v*/
+dist_v*/
+releases/
+
+# ============================================================================
+# Android / Gradle / Kotlin / IDE Artifacts
+# ============================================================================
+.gradle/
+build/
+*/build/
+local.properties
+.idea/
+*.iml
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+keystore.properties
+
+# ============================================================================
+# Python / OS / Sensitive User Files
+# ============================================================================
+__pycache__/
+*.py[cod]
+cookies.txt
+gui-settings.json
+Thumbs.db
+.DS_Store
