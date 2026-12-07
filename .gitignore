@@ -19,6 +19,7 @@ releases/
 # Android / Gradle / Kotlin / IDE Artifacts
 # ============================================================================
 .gradle/
+.kotlin/
 build/
 */build/
 local.properties
