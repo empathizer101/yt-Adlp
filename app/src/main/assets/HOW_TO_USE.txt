@@ -1,0 +1,105 @@
+================================================================================
+  yt-Adlp (Android Wrapper for YT-DLP v0.2.0) - QUICK START & TUTORIAL GUIDE
+================================================================================
+
+Welcome! yt-Adlp is an experimental, AI-assisted ("vibecoded") Android wrapper
+created by @empathizer101 (https://github.com/empathizer101/yt-Adlp) and powered
+by yt-dlp, youtubedl-android, FFmpeg, QuickJS (qjs), and aria2c.
+
+DISCLAIMER: Use at your own discretion. Always respect copyright laws and site
+terms of service.
+
+--------------------------------------------------------------------------------
+1. INSTALLING ON YOUR ANDROID PHONE (ANDROID 7.0 - ANDROID 15+)
+--------------------------------------------------------------------------------
+1. Download yt-Adlp-v0.2.0-universal.apk (works on arm64-v8a, armeabi-v7a,
+   x86_64, and x86 devices — including Android 7/8/9/10/11/12/13/14/15).
+2. Tap the .apk file in your phone's Files / Downloads app and allow "Install
+   unknown apps" if prompted.
+3. Launch yt-Adlp! On first launch, the app unpacks its bundled Python/yt-dlp,
+   FFmpeg, QuickJS, and aria2c engines automatically.
+   * On Android 13+ (including Samsung One UI): allow Notifications when prompted
+     so the live background download progress bar can appear.
+   * On Android 7-9: allow Storage permission when prompted so files can be
+     saved into Downloads/yt-Adlp.
+
+--------------------------------------------------------------------------------
+2. QUICK START & ANDROID SHARE SHEET
+--------------------------------------------------------------------------------
+Method 1 — Share Directly From Any App (Fastest):
+  1. In YouTube, Chrome, X/Twitter, TikTok, Instagram, or Bilibili, tap [Share].
+  2. Pick "yt-Adlp" from the Android Share Sheet.
+  3. yt-Adlp opens with the link pre-filled and checks its Session Link Status!
+
+Method 2 — Paste Inside yt-Adlp:
+  1. Copy any video or playlist link and tap [Paste] next to "Video / Playlist URL".
+  2. Check the Link Status badge & Color Code Legend below the URL box:
+       * Blue       -> New link (not downloaded yet in this session)
+       * Amber      -> Currently downloading
+       * Dark Green -> Already downloaded during this session! (e.g., 2x)
+       * Red        -> Previous attempt in this session failed
+  3. Pick a format in "Download Mode" (default: Video MP4 Compatible H.264/AAC).
+     Optionally toggle [x] Download Entire Playlist.
+  4. Tap [Start Download]. If a matching file already exists, choose:
+       [Overwrite File], [Duplicate (Name (1).ext)], or [Cancel].
+  5. Switch apps or lock your screen freely — the Foreground Service keeps
+     downloading with a live notification bar (%, speed, ETA, Cancel button).
+  6. Saved media goes to Downloads/yt-Adlp/ (or your custom SAF folder) and
+     appears automatically in Gallery, Music, and VLC.
+
+--------------------------------------------------------------------------------
+3. COMMON MODES & RECIPES
+--------------------------------------------------------------------------------
+* STANDARD & HIGH-RES VIDEO:
+    - Video MP4 (Compatible H.264/AAC - Recommended): Best phone compatibility.
+    - Video 4K / 2160p (MP4) or (MKV - Best VP9/AV1): Ultra HD 4K.
+    - Video 2K / 1440p (MP4), 1080p, 720p, 480p, 360p (MP4).
+* MUSIC / AUDIO-ONLY:
+    - Audio Only - MP3 (Best Quality 320k / VBR 0)
+    - Audio Only - M4A / AAC (Best Quality)
+    - Audio Only - FLAC (Lossless Music) / WAV (Uncompressed) / Original
+    (Cover art thumbnails and metadata are embedded when Embed Thumbnail is ON.)
+* PLAYLISTS:
+    - Pick any "Playlist - ..." preset OR toggle [x] Download Entire Playlist.
+    - Organized into Downloads/yt-Adlp/<Playlist Name>/<Index - Title>.<ext>.
+* CUSTOM / DIRECT CLI COMMAND:
+    - Select "Custom / Direct CLI Command" and enter raw yt-dlp flags in
+      Settings -> Advanced & Config (or append extra flags to any preset).
+
+--------------------------------------------------------------------------------
+4. COOKIES & LOGIN AUTHENTICATION ON ANDROID
+--------------------------------------------------------------------------------
+Unlike Windows (--cookies-from-browser), Android's app sandbox prevents any
+non-rooted app from reading Chrome or Firefox's private cookie database.
+yt-Adlp solves this in two clean ways (Settings -> Auth & Network):
+
+  METHOD A (Easiest on Phone): Built-in WebView Login & Cookie Exporter
+    1. Open Settings -> Auth & Network -> tap [WebView Login & Export Cookies].
+    2. Tap a quick site chip (YouTube, X/Twitter, Bilibili, Instagram, TikTok)
+       or enter a URL, then sign in inside the built-in browser view.
+    3. Tap [Save Cookies for yt-Adlp] — cookies are exported directly to
+       private app storage as Netscape cookies.txt and enabled automatically!
+
+  METHOD B: Import an Existing cookies.txt File
+    1. Export Netscape cookies.txt (e.g., via "Get cookies.txt LOCALLY" on PC
+       in Incognito on youtube.com/robots.txt, then close Incognito without
+       signing out) and copy it to your phone.
+    2. In Settings -> Auth & Network, pick "Cookies File (.txt)" and tap
+       [Import cookies.txt...].
+
+SAFETY NOTE: Only enable cookies when a site asks for login/bot verification.
+Never share your cookies.txt file with anyone.
+
+--------------------------------------------------------------------------------
+5. YOUTUBE CDN / STALL MITIGATION & ENGINE UPDATES
+--------------------------------------------------------------------------------
+* Recommended (Force IPv4 + Chunked CDN) is ON by default (-4, 2M HTTP chunks,
+  4x concurrent fragments, 20s socket timeout, 15 retries, exponential backoff).
+* Auto-Switch to HLS if CDN Times Out automatically retries via segmented HLS
+  (m3u8) after 2 consecutive CDN timeout stalls.
+* Optional Aria2c: Toggle "Use Aria2c Downloader" in Settings -> Auth & Network
+  to accelerate downloads using bundled libaria2c.so.
+* OTA yt-dlp Updates: Tap [Update yt-dlp] on the Home screen or Tools menu to
+  update Python yt-dlp over-the-air (STABLE or NIGHTLY). Native FFmpeg/QuickJS
+  update with new yt-Adlp .apk releases.
+================================================================================

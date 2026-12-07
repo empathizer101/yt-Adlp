@@ -1,6 +1,7 @@
 # ============================================================================
 # Reference & Legacy Windows Desktop Binaries (keep locally, never commit)
 # ============================================================================
+legacy_windows_reference/
 Copied-from-yt-dlp-gui/
 yt-dlp.exe
 ffmpeg/
@@ -30,6 +31,7 @@ captures/
 *.aab
 *.ap_
 *.dex
+keystore/
 *.jks
 *.keystore
 keystore.properties
